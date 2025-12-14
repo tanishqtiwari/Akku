@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>For My Akku</title>
+
+<!-- Blood font -->
+<link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+<!-- Readable horror-romantic font -->
+<link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top, #111 0%, #000 70%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #b30000;
+    overflow-x: hidden;
+  }
+
+  .container {
+    max-width: 850px;
+    padding: 40px 30px;
+    text-align: center;
+  }
+
+  /* HEADER */
+  h1 {
+    position: relative;
+    font-family: 'Nosifer', cursive;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    letter-spacing: 3px;
+    margin-bottom: 50px;
+    color: #b30000;
+    text-shadow:
+      0 0 10px #8b0000,
+      0 0 30px #ff1a1a;
+    animation: glow 3s infinite alternate;
+  }
+
+  /* BODY TEXT */
+  .letter {
+    position: relative;
+    font-family: 'Creepster', cursive;
+    font-size: 1.4rem;
+    line-height: 2;
+    color: #b30000;
+    text-shadow:
+      0 0 6px #8b0000,
+      0 0 18px #ff0000;
+    padding: 35px;
+    background: rgba(255, 0, 0, 0.04);
+    border-radius: 14px;
+    box-shadow: 0 0 40px rgba(179, 0, 0, 0.2);
+  }
+
+  /* BLOOD DRIP EFFECT (USED FOR BOTH) */
+  h1::after,
+  .letter::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    width: 4px;
+    height: 60px;
+    background: linear-gradient(to bottom, #b30000, transparent);
+    transform: translateX(-50%);
+    animation: drip 3s infinite;
+  }
+
+  /* EXTRA SMALL RANDOM DRIPS */
+  .letter::before {
+    content: '';
+    position: absolute;
+    left: 20%;
+    top: 100%;
+    width: 3px;
+    height: 45px;
+    background: linear-gradient(to bottom, #8b0000, transparent);
+    animation: drip 2.4s infinite;
+  }
+
+  @keyframes drip {
+    0% { height: 0; opacity: 1; }
+    70% { height: 60px; opacity: 1; }
+    100% { height: 80px; opacity: 0; }
+  }
+
+  @keyframes glow {
+    from {
+      text-shadow:
+        0 0 5px #8b0000,
+        0 0 15px #b30000;
+    }
+    to {
+      text-shadow:
+        0 0 15px #ff1a1a,
+        0 0 40px #ff0000;
+    }
+  }
+
+  strong {
+    color: #ff3333;
+  }
+</style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>For My Akku</h1>
+
+    <div class="letter">
+      I love you, <strong>Akshat Verma</strong>, more deeply than words can ever explain.
+      You mean comfort, strength, and safety to me all at once.
+      When I think of you, my heart feels lighter, like everything makes sense for a moment.
+      You inspire me, support me, and make me believe in love just by being you.
+      My feelings for you are honest and pure, growing stronger with every thought,
+      every memory, every hope.
+      <br><br>
+      You are not just someone I love —
+      <strong>you are someone I cherish with my whole heart.</strong>
+    </div>
+  </div>
+</body>
+</html>
